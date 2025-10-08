@@ -1,0 +1,1 @@
+export default function PostCard({ image, caption }) { return (<div className="bg-white/5 rounded-xl p-3 shadow-md"><div className="w-full h-80 triangle-clip overflow-hidden rounded-xl bg-black"><img src={image} alt="post" className="w-full h-full object-cover" /></div><p className="mt-3 text-gray-200">{caption}</p></div>); }

@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next { height: 100%; }
+body { background: linear-gradient(180deg,#000,#071029); color: #e6eef8; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto; }
+.triangle-clip { clip-path: polygon(50% 0%, 0% 100%, 100% 100%); }
